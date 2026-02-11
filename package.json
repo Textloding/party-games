@@ -1,0 +1,45 @@
+{
+  "name": "party-games",
+  "version": "1.0.0",
+  "description": "大屏幕多人派对游戏合集 - 支持50+人同时参与，手机扫码即玩",
+  "main": "server/index.js",
+  "author": "",
+  "license": "MIT",
+  "keywords": [
+    "party-game",
+    "multiplayer",
+    "socket.io",
+    "big-screen",
+    "qrcode",
+    "gold-miner",
+    "tank-battle",
+    "squid-game",
+    "tug-of-war",
+    "racing"
+  ],
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "node server/index.js",
+    "client": "cd client && npm run dev",
+    "install-all": "npm install && cd client && npm install",
+    "build": "cd client && npm install && npm run build",
+    "start": "NODE_ENV=production node server/index.js",
+    "start:win": "set NODE_ENV=production && node server/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "cors": "^2.8.5",
+    "qrcode": "^1.5.3"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
